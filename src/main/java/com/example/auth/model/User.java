@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
 
 
 @Entity
+@Table(name = "Users")
 public class User {
 
     @Id
